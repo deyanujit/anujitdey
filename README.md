@@ -40,22 +40,9 @@ A cybersecurity-focused academic project exploring suspicious-message detection 
 
 A peer-to-peer textbook exchange platform concept designed to make academic resources more accessible.
 
-### AURA
-
-An AI-powered personal assistant ecosystem exploring intelligent agents, automation, and shared knowledge management.
+### [AURA — Personal AI Assistant](https://github.com/deyanujit/aura-personal-assistant)
+An Android-first personal AI assistant with a coordinated five-role agent architecture, PWA interface, and server-side AI backend.
 
 ## GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anujitdey&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anujitdey&layout=compact&theme=tokyonight&hide_border=true)
-
-## Let's Connect
-
-- Email: deyanujit2002@gmail.com
-
-- GitHub: [github.com/anujitdey](https://github.com/anujitdey)
-
----
-
-Always curious. Always learning. Always building.
